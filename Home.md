@@ -3,7 +3,7 @@
 The main purpose of this software is to replicate the experiments done in the publications listed below.
 The second purpose of this software is to allow others to re-use this software under the MIT license (see LICENSE). In case of re-use I kindly ask to cite the references below, where appropriate.
 
-Warning: The source code may consist of dead code, unused code (including unused parameters), wrongly documented code, or simply not working code parts. In short, it is (mainly) written for replicating the experiments and has not been (much) cleaned-up afterwards. No guarantees whatsoever.
+**Warning:** The source code may consist of dead code, unused code (including unused parameters), wrongly documented code, or simply not working code parts. In short, it is (mainly) written for replicating the experiments and has not been (much) cleaned-up afterwards. No guarantees whatsoever.
 
 Currently supported reinforcement learning (RL) environments: Generalized maze, SZ-Tetris
 
